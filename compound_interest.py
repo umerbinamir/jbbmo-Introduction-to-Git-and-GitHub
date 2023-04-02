@@ -12,6 +12,10 @@
 # compound interest = p * (1 + r/100)^t
 
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 def compound_interest(p, t, r):
     return p * (pow((1 + r / 100), t))
 
